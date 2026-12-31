@@ -1,0 +1,69 @@
+{
+  "deftheme": {
+    "name": "Default",
+    "properties": [
+      {
+        "nid": 1000454,
+        "strtype": "THEME_COLOR",
+        "strval": "fxCommandColor",
+        "intarray": [
+          255,
+          107,
+          107,
+          255
+        ],
+        "InheritedType": 0
+      },
+      {
+        "nid": 1000455,
+        "strtype": "THEME_COLOR",
+        "strval": "colorCmdColor",
+        "intarray": [
+          255,
+          179,
+          42,
+          255
+        ],
+        "InheritedType": 0
+      },
+      {
+        "nid": 1000456,
+        "strtype": "THEME_COLOR",
+        "strval": "color2CmdColor",
+        "intarray": [
+          254,
+          255,
+          31,
+          255
+        ],
+        "InheritedType": 0
+      },
+      {
+        "nid": 1000457,
+        "strtype": "THEME_COLOR",
+        "strval": "tlineCmdColor",
+        "intarray": [
+          86,
+          230,
+          98,
+          255
+        ],
+        "InheritedType": 0
+      },
+      {
+        "nid": 1000459,
+        "strtype": "THEME_COLOR",
+        "strval": "animCmdColor",
+        "intarray": [
+          107,
+          168,
+          255,
+          255
+        ],
+        "InheritedType": 0
+      }
+    ]
+  },
+  "themes": [],
+  "selected_theme": "Default"
+}

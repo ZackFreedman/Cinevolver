@@ -1,0 +1,12 @@
+{
+    "recommendations": [
+        "Jason2866.esp-decoder",
+        "dbaeumer.vscode-eslint",
+        "pioarduino.pioarduino-ide",
+        "platformio.platformio-ide",
+        "rvest.vs-code-prettier-eslint"
+    ],
+    "unwantedRecommendations": [
+        "ms-vscode.cpptools-extension-pack"
+    ]
+}

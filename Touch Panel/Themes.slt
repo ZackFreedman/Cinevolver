@@ -1,0 +1,45 @@
+{
+  "deftheme": {
+    "name": "Default",
+    "properties": [
+      {
+        "nid": 1001007,
+        "strtype": "THEME_COLOR",
+        "strval": "Green",
+        "intarray": [
+          0,
+          102,
+          0,
+          255
+        ],
+        "InheritedType": 0
+      },
+      {
+        "nid": 1001008,
+        "strtype": "THEME_COLOR",
+        "strval": "Red",
+        "intarray": [
+          255,
+          0,
+          0,
+          255
+        ],
+        "InheritedType": 0
+      },
+      {
+        "nid": 1001043,
+        "strtype": "THEME_COLOR",
+        "strval": "Boring Grey",
+        "intarray": [
+          202,
+          202,
+          202,
+          255
+        ],
+        "InheritedType": 0
+      }
+    ]
+  },
+  "themes": [],
+  "selected_theme": "Default"
+}

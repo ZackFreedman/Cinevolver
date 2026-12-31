@@ -1,0 +1,1 @@
+This firmware was heavily based on Scott Bezek's SmartKnob. For more information, visit https://github.com/scottbez1/smartknob
