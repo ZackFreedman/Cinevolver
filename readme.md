@@ -1,4 +1,4 @@
-#Cinevolver Prototype
+# Cinevolver Prototype
 ***Customizable Interface for Nonlinearly Editing Voidstar Lab's Videos for Everyone to Replicate***
 
 A video-editing control surface that uses force-feedback haptics and touch sensors to give you all the transport controls, all the time. 
